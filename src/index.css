@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-dominant: #4F46E5;
+  --color-secondary: #F97316;
+  --color-neutral: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-text-main: #F97316;
+  --color-text-muted: #4F46E5;
+  --color-border: #F8FAFC;
+  --color-success: #F97316;
+  --color-warning: #4F46E5;
+  --color-error: #F8FAFC;
+}
+
+body {
+  background-color: var(--color-neutral);
+  color: var(--color-text-main);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  direction: rtl;
+  text-align: right;
+  margin: 0;
+  padding: 0;
+}
