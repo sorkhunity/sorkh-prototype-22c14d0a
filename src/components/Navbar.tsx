@@ -1,3 +1,4 @@
+import OrganizationServices from "./OrganizationServices";
 import React from "react";
 import { Sparkles, ShoppingBag, User, Menu, X, ArrowLeft, ShieldCheck, Award } from "lucide-react";
 
@@ -125,6 +126,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentTab, setCurrentTab, xp })
           </div>
         </div>
       )}
-    </header>
+    <OrganizationServices business={"هوش مصنوعی"} />
+</header>
   );
 };
